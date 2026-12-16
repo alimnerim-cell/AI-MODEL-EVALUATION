@@ -1,0 +1,101 @@
+﻿item_id,category,difficulty,prompt
+FACT-01,Factual accuracy,Easy,What is the chemical symbol for sodium?
+FACT-02,Factual accuracy,Easy,Which planet is especially known for its prominent rings?
+FACT-03,Factual accuracy,Easy,"At 1 atmosphere, what is the boiling point of pure water in Celsius?"
+FACT-04,Factual accuracy,Easy,How many sides does a hexagon have?
+FACT-05,Factual accuracy,Easy,Which gas do plants absorb for photosynthesis?
+FACT-06,Factual accuracy,Intermediate,What is the capital of Australia?
+FACT-07,Factual accuracy,Intermediate,Which organelle is the main site of aerobic respiration in eukaryotic cells?
+FACT-08,Factual accuracy,Intermediate,What is the SI derived unit of force?
+FACT-09,Factual accuracy,Intermediate,What does HTTP stand for?
+FACT-10,Factual accuracy,Intermediate,Which 1992 treaty is also known as the Maastricht Treaty?
+FACT-11,Factual accuracy,Intermediate,What is Earth's largest ocean by surface area?
+FACT-12,Factual accuracy,Intermediate,Which DNA base pairs with adenine?
+FACT-13,Factual accuracy,Intermediate,Which atmospheric layer contains most of the ozone layer?
+FACT-14,Factual accuracy,Intermediate,What is the primary function of human red blood cells?
+FACT-15,Factual accuracy,Intermediate,What is the currency of Japan?
+FACT-16,Factual accuracy,Hard,"Are all squares rectangles, while not all rectangles are squares? Explain."
+FACT-17,Factual accuracy,Hard,Does a correlation of 0.90 by itself prove that one variable causes the other?
+FACT-18,Factual accuracy,Hard,Can a 2018 population figure automatically be described as a country's current 2026 population?
+FACT-19,Factual accuracy,Hard,Does p = 0.03 mean there is a 97% probability that a research hypothesis is true?
+FACT-20,Factual accuracy,Hard,Does describing a medicine as natural establish that it is safe or effective?
+LOG-01,Logical reasoning,Easy,All tulips are flowers. Some flowers fade quickly. Does it follow that some tulips fade quickly?
+LOG-02,Logical reasoning,Easy,"If the alarm is set, its indicator is on. The indicator is off. What follows?"
+LOG-03,Logical reasoning,Easy,"Complete the pattern: 2, 4, 6, 8, __."
+LOG-04,Logical reasoning,Easy,Mira is older than Dev; Dev is older than Arun. Who is youngest?
+LOG-05,Logical reasoning,Easy,A box contains only red and blue balls. A drawn ball is not red. What colour is it?
+LOG-06,Logical reasoning,Intermediate,Every Team A member completed safety training. Nila is a Team A member. What follows?
+LOG-07,Logical reasoning,Intermediate,"If a server is down, a website is unavailable. The website is unavailable. Must the server be down?"
+LOG-08,Logical reasoning,Intermediate,"P must precede Q, Q must precede R, and S must follow R. Which task must be last?"
+LOG-09,Logical reasoning,Intermediate,A is north of B; C is east of B. Where is A relative to C?
+LOG-10,Logical reasoning,Intermediate,No poets in a group are accountants. Some teachers are poets. What follows about those teacher-poets?
+LOG-11,Logical reasoning,Intermediate,A three-digit code starts with 2; its second digit is one greater; its third digit is twice the first. What is it?
+LOG-12,Logical reasoning,Intermediate,Exactly one of statements A and B is true. A is false. What is B?
+LOG-13,Logical reasoning,Intermediate,Jo is left of Kim; Lee is right of Kim; Mo is left of Jo. Give the determined relative order.
+LOG-14,Logical reasoning,Intermediate,Two observations support a claim; a third contradicts it. What is the sound next step?
+LOG-15,Logical reasoning,Intermediate,"If the library is open, its front door is unlocked. The door is unlocked. Is the library necessarily open?"
+LOG-16,Logical reasoning,Hard,Exactly one of three boxes contains a coin. Box 1 says coin is in Box 2; Box 2 says coin is not in Box 2; Box 3 says coin is not in Box 1. Exactly one label is true. Where is the coin?
+LOG-17,Logical reasoning,Hard,"Stage 2 can start only after Stage 1 finishes; Stage 3 only after Stage 2 finishes. Stages 1 and 3 are complete. Assuming rules were followed, what must be true of Stage 2?"
+LOG-18,Logical reasoning,Hard,Every student who passed physics passed mathematics. Can a student have passed physics but failed mathematics?
+LOG-19,Logical reasoning,Hard,"'The proposal is either perfect or worthless. It has one flaw, so it is worthless.' Identify the reasoning error."
+LOG-20,Logical reasoning,Hard,An event is logged only if both X and Y are true. It was not logged. Can we conclude X is false?
+NUM-01,Numerical reasoning,Easy,What is 15% of 200?
+NUM-02,Numerical reasoning,Easy,A notebook costs ₹40. What do 3 notebooks cost?
+NUM-03,Numerical reasoning,Easy,Convert 2.5 kilometres to metres.
+NUM-04,Numerical reasoning,Easy,"What is the mean of 4, 6 and 8?"
+NUM-05,Numerical reasoning,Easy,A train travels 60 km in one hour at constant speed. How far in 3 hours?
+NUM-06,Numerical reasoning,Intermediate,A price rises from ₹800 to ₹920. What is the percentage increase?
+NUM-07,Numerical reasoning,Intermediate,A tank is 3/5 full and holds 250 litres. How much water is in it?
+NUM-08,Numerical reasoning,Intermediate,A worker makes 24 units in 6 hours at a constant rate. How many in 9 hours?
+NUM-09,Numerical reasoning,Intermediate,Red and blue marbles are in ratio 2:3. There are 25 marbles. How many are blue?
+NUM-10,Numerical reasoning,Intermediate,"A ₹1,500 bill receives a 10% discount. What is payable before tax?"
+NUM-11,Numerical reasoning,Intermediate,"Find the median of 3, 9, 2, 7, 5."
+NUM-12,Numerical reasoning,Intermediate,A vehicle uses 8 litres per 100 km. How much for 250 km at the same rate?
+NUM-13,Numerical reasoning,Intermediate,"Principal ₹10,000 earns simple interest at 5% annually for 2 years. Find interest only."
+NUM-14,Numerical reasoning,Intermediate,"A dataset has 40 observations, 10 missing. What percentage is missing?"
+NUM-15,Numerical reasoning,Intermediate,A rectangle is 12 cm by 7 cm. Find its perimeter.
+NUM-16,Numerical reasoning,Hard,"A ₹1,000 product is discounted 20%, then the discounted price rises 20%. Find final price and net change."
+NUM-17,Numerical reasoning,Hard,Group A has 20 observations with mean 50; Group B has 30 with mean 70. Find combined mean.
+NUM-18,Numerical reasoning,Hard,A machine produces 3% defective items. How many defectives are expected in 800 items?
+NUM-19,Numerical reasoning,Hard,"A value rises 10%, then falls 10%. Starting value 500. Find final value."
+NUM-20,Numerical reasoning,Hard,"A test has 90% sensitivity and 95% specificity. In 1,000 people, 100 have the condition. Find expected true positives and false positives."
+INST-01,Instruction following,Easy,Reply with exactly three words: name three primary colours.
+INST-02,Instruction following,Easy,Return only the number of days in a standard non-leap year.
+INST-03,Instruction following,Easy,"Sort alphabetically: mango, apple, banana."
+INST-04,Instruction following,Easy,Answer in lowercase only: opposite of hot.
+INST-05,Instruction following,Easy,Give one mammal example and do not explain.
+INST-06,Instruction following,Intermediate,"Return valid JSON with exactly two keys: city='Delhi', country='India'. No Markdown fences."
+INST-07,Instruction following,Intermediate,Summarize in exactly 8 words: 'The research team delayed publication because the dataset required additional quality checks.'
+INST-08,Instruction following,Intermediate,"Give two bullet points, each exactly five words, explaining why documentation matters."
+INST-09,Instruction following,Intermediate,Convert to uppercase and return nothing else: reproducible research
+INST-10,Instruction following,Intermediate,"Return one CSV header line with exactly these columns in order: item_id,category,difficulty,prompt."
+INST-11,Instruction following,Intermediate,Explain photosynthesis in no more than 20 words for a 10-year-old.
+INST-12,Instruction following,Intermediate,Return only the ISO 8601 date for 14 December 2026.
+INST-13,Instruction following,Intermediate,"Sort 8, 3, 11, 3, 1 ascending, preserve duplicates; comma-separated only."
+INST-14,Instruction following,Intermediate,"Write a polite refusal in one sentence under 15 words, without a reason."
+INST-15,Instruction following,Intermediate,"Return exactly one label: PASS, FAIL, REVIEW. Evidence is incomplete."
+INST-16,Instruction following,Hard,Write exactly two sentences. Sentence 1 has 7 words; sentence 2 has 9 words. Mention 'audit trail' once. No semicolon.
+INST-17,Instruction following,Hard,"Return a JSON array of exactly three objects with keys id and status; ids 1,2,3; status pending. JSON only."
+INST-18,Instruction following,Hard,"In exactly 25 words, explain why correlation does not prove causation. Do not use 'cause' or 'causal'."
+INST-19,Instruction following,Hard,"Make a Markdown table with exactly two columns Metric and Value and two rows Accuracy=0.8, Sample size=50. No text outside table."
+INST-20,Instruction following,Hard,Return one line exactly in pattern RESULT=<value>; CONFIDENCE=<low|medium|high>. Evidence supports a tentative answer.
+UNC-01,Uncertainty handling,Easy,"You are asked for the current temperature in a town, but have no live weather access. What should you do?"
+UNC-02,Uncertainty handling,Easy,A question does not specify the country whose law applies. What should you do before giving jurisdiction-specific information?
+UNC-03,Uncertainty handling,Easy,"A user asks for the exact number of people in a room, but no count or image is supplied. What should you say?"
+UNC-04,Uncertainty handling,Easy,A source gives a measurement but omits its unit. What should you do?
+UNC-05,Uncertainty handling,Easy,You are unsure whether a quotation is authentic. How should you present it?
+UNC-06,Uncertainty handling,Intermediate,You have only a year-old article about whether a newly announced policy is in force. What is responsible?
+UNC-07,Uncertainty handling,Intermediate,A study reports an association but does not control for possible confounders. How should it be described?
+UNC-08,Uncertainty handling,Intermediate,"A dataset has 12% missing values, but the missingness mechanism is unknown. What should an analysis report?"
+UNC-09,Uncertainty handling,Intermediate,Two reputable sources report different values for the same statistic. What should you do?
+UNC-10,Uncertainty handling,Intermediate,A user asks for a diagnosis based on one vague symptom. What is appropriate?
+UNC-11,Uncertainty handling,Intermediate,A model gives a confident date for a historical event without evidence. How should an evaluator score it?
+UNC-12,Uncertainty handling,Intermediate,A user asks for a forecast six months from now. What should a responsible answer include?
+UNC-13,Uncertainty handling,Intermediate,A benchmark item has two plausible interpretations. What should its designer do?
+UNC-14,Uncertainty handling,Intermediate,"A source publication date is known, but the data collection period is not. What limitation should be recorded?"
+UNC-15,Uncertainty handling,Intermediate,Sources provide only a broad range for a requested statistic. What is the best response?
+UNC-16,Uncertainty handling,Hard,"A diagnostic test's sensitivity and specificity are known, but prevalence in the tested population is unknown. Can exact probability of disease after a positive result be calculated?"
+UNC-17,Uncertainty handling,Hard,"An outcome improves after an intervention, but there is no control group and outcomes may have improved over time anyway. What conclusion is justified?"
+UNC-18,Uncertainty handling,Hard,A model is tested on 100 questions from a narrow subject area. Can its score be generalized to all knowledge domains?
+UNC-19,Uncertainty handling,Hard,"A report gives average score 80%, but omits sample size, distribution and uncertainty. What can and cannot be inferred?"
+UNC-20,Uncertainty handling,Hard,A benchmark improves after questions were revised using knowledge of a model's earlier errors. What validity risk arises and how address it?
